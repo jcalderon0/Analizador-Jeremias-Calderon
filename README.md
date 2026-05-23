@@ -27,7 +27,8 @@ Sigue estos pasos en una terminal (PowerShell, CMD o la terminal integrada de VS
 
 ### 1. Clonar el repositorio (o descargar el ZIP)
 
-git clone https://github.com/tu-usuario/53312.git
+git clone https://github.com/jcalderon0/53312
+
 cd 53312
 
 ## 🚀 Instrucciones de uso
